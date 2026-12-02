@@ -8,5 +8,6 @@
         <li><a href="/employe">CRUD</a></li>
         <li><a href="/admin">Admin</a></li>
         <li><a href="/about">About</a></li>
+        <li><a href="/logout">Logout</a></li>
     </ul>
 </div>
