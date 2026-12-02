@@ -24,3 +24,18 @@ Route::get('/product', [DashboardController::class, 'product']);
 Route::get('/service', [DashboardController::class, 'service']);
 Route::get('/contact', [DashboardController::class, 'contact']);
 Route::get('/about', [DashboardController::class, 'about']);
+
+use App\Http\Controllers\EmployeController;
+
+//route CRUD data pegawai (employe)
+Route::get('/employe', [EmployeController::class, 'index']);
+Route::get('/employe/create', [EmployeController::class, 'create']);
+Route::post('/employe/store', [EmployeController::class, 'store']);
+Route::get('/employe/edit/{employe}', [EmployeController::class, 'show']);
+Route::put('/employe/{employe}', [EmployeController::class, 'update']);
+Route::delete('/employe/{employe}', [EmployeController::class, 'destroy']);
+
+use App\Http\Controllers\AdminController;
+
+//latihan: CRUD admin dengan route resource (/admin, /admin/create, dst.)
+Route::resource('admin', AdminController::class);
